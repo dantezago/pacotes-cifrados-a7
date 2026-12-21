@@ -1,10 +1,10 @@
 {
  "formato": 1,
  "id": "59929559ca7bcdb8e286",
- "versao": 3,
- "gerado_em": "20261221-155133",
+ "versao": 4,
+ "gerado_em": "20261221-162259",
  "pacote": "pacote.bin",
- "bytes": 334996,
- "sha256": "9fe9694e78f95cce3fe0a9f5d4777b013200c9333bfc796a6b67ec522410dc00",
- "mac": "9323e92ff38fecbbc90d33e14487df6c645d059f9365b8a19616aeb41b5b3fe8"
+ "bytes": 341108,
+ "sha256": "a56ef37447cdb3c2e1ff4221e996266ace60642292781ca26b4fa00ca02da7c4",
+ "mac": "9acaadfebcf9eaa9b87e2b4fd9b0dff81a0df5569f18782f1f21de545365ad3a"
 }
